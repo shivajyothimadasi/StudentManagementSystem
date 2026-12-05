@@ -47,6 +47,8 @@ pip install mysql-connector-python
 ```bash
 python main.py
 ```
+## Project Status
+Currently under development
 
 ## Author
 B.Tech CSE (AI & ML) Student
