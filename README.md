@@ -51,4 +51,5 @@ python main.py
 Currently under development
 
 ## Author
+SHIVAJYOTHI MADASI
 B.Tech CSE (AI & ML) Student
